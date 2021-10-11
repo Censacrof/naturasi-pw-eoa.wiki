@@ -1,14 +1,12 @@
-# NaturaSì
-
-## 1) Presentazione dell'impresa
-### Tipo di Impresa
+# Presentazione dell'impresa
+## Tipo di Impresa
 NaturaSì una società benefit (è stata la prima del suo settore in italia) che fa parte del gruppo EcorNaturaSì Spa
 
-### Settore, industria, mercati
+## Settore, industria, mercati
 NaturaSì è una catena di negozi, parte in franchising e parte in gestione diretta, specializzati nella vendita al dettaglio di prodotti biologici e biodinamici. Dal **{inserire data}** è possibile acquistare i prodotti dallo shop online.
 *(non solo prodotti alimentari)*
 
-### Storia del gruoppo EcorNaturaSì Spa
+## Storia del gruoppo EcorNaturaSì Spa
 **1985**  
 A Conegliano Veneto nasce Ariele, negozio specializzato in prodotti biologici e biodinamici.
 
