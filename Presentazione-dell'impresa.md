@@ -57,3 +57,16 @@ Entra a far parte di BiotoBio anche La finestra sul cielo.
 
 **2020**  
 Red Circle Investment lascia la compagine sociale e le azioni sono acquistate da Ulirosa e da due nuovi soci: Luisante S.A. e Bio Iniziative S.r.l..
+
+## Dimensioni
+```
+ - 300 aziende agricole con cui collaboriamo
+ - 7'000 ettari dedicati alle produzioni dei prodotti a marchio e ortofrutta
+ - 469'969'000 € di fatturato nel 2020
+ - Oltre 7'000 punti vendita serviti sul territorio italiano
+ - 327 negozi NaturaSì
+ - Oltre 700'000 clienti fidelizzati
+ - Oltre 9'000 prodotti commercializzati certificati bio
+ - 1650 collaboratori
+```  
+**{Citare bilancio di sostenibilità}**
