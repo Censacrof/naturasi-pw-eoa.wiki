@@ -1,4 +1,3 @@
-# Presentazione dell'impresa
 ## Tipo di Impresa
 NaturaSì una società benefit (è stata la prima del suo settore in italia) che fa parte del gruppo EcorNaturaSì Spa
 
