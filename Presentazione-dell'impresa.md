@@ -71,3 +71,7 @@ Red Circle Investment lascia la compagine sociale e le azioni sono acquistate da
 **{Citare bilancio di sostenibilità}**
 
 # Localizzazione
+ - Sede legale: S. Vendemiano (Treviso)
+ - Sede uffici: Verona
+ - Sede ufficio acquisti: Milano
+ - Sede commerciale e logistica: Bentivoglio (Bologna)
