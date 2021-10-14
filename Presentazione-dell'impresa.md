@@ -57,7 +57,7 @@ Entra a far parte di BiotoBio anche La finestra sul cielo.
 **2020**  
 Red Circle Investment lascia la compagine sociale e le azioni sono acquistate da Ulirosa e da due nuovi soci: Luisante S.A. e Bio Iniziative S.r.l..
 
-## Dimensioni
+# Dimensioni
 ```
  - 300 aziende agricole con cui collaboriamo
  - 7'000 ettari dedicati alle produzioni dei prodotti a marchio e ortofrutta
@@ -70,4 +70,4 @@ Red Circle Investment lascia la compagine sociale e le azioni sono acquistate da
 ```  
 **{Citare bilancio di sostenibilità}**
 
-## Localizzazione
+# Localizzazione
