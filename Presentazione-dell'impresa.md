@@ -75,3 +75,9 @@ Red Circle Investment lascia la compagine sociale e le azioni sono acquistate da
  - Sede uffici: Verona
  - Sede ufficio acquisti: Milano
  - Sede commerciale e logistica: Bentivoglio (Bologna)
+
+# Clienti principali
+ - Persone interessate all'acquisto di prodotti biologici e/o biodinamici tramite vendita al dettaglio
+ - Imprenditori interessati ad aprire un negozio NaturaSì in franchising
+
+# 
