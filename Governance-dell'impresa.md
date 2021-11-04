@@ -1,3 +1,4 @@
+## Struttura societaria
 EcorNaturaSì S.p.a. segue il **SISTEMA TRADIZIONALE** ed è quindi formata dai seguenti organi di controllo:
 - Consiglio di amministrazione
 - Collegio sindacale
@@ -23,3 +24,10 @@ vigila sull’osservanza della legge e dello statuto, sul rispetto dei
 principi di corretta amministrazione ed in particolare sull’adeguatezza dell’assetto
 organizzativo, amministrativo e contabile adottato dalla Società e sul suo corretto
 funzionamento.
+
+## Rapporti con gli stakeholder
+* Manager -> **(stock options?)**
+* Imprese facenti parte del gruppo -> **accordi commerciali, (azioni condivise?)**
+* Clienti -> **campagne di marketing, corsi di aggiornamento, franchising**
+* Soci -> **bilancio**
+* Responsabilità sociale -> **Avere un impatto positivo sull'ambiente e sulla salute del consumatore attraverso la distribuzione di prodotti biologici e biodinamici**
