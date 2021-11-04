@@ -1,3 +1,5 @@
+# Gruppo EcorNaturaSì S.p.a
+
 ## Struttura societaria
 EcorNaturaSì S.p.a. segue il **SISTEMA TRADIZIONALE** ed è quindi formata dai seguenti organi di controllo:
 - Consiglio di amministrazione
@@ -31,3 +33,6 @@ funzionamento.
 * Clienti -> **campagne di marketing, corsi di aggiornamento, franchising**
 * Soci -> **bilancio**
 * Responsabilità sociale -> **Avere un impatto positivo sull'ambiente e sulla salute del consumatore attraverso la distribuzione di prodotti biologici e biodinamici**
+
+# Da ora parliamo di NaturaSì
+
