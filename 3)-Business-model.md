@@ -15,7 +15,7 @@ Il secondo aspetto è legato alla sicurezza e alla stabilità offerta da un bran
 Inoltre, il mercato del biologico è in crescita: http://www.vita.it/it/article/2021/01/15/raddoppiato-in-dieci-anni-il-mercato-del-bio/157990/
 
 **Channels**
-// nei canali bisogna tenere conto, per completezza, di 4 punti: awareness, evaluation, purchase e aftersale. 
+// nei canali bisogna tenere conto, per completezza, di 4 punti: awareness, evaluation, purchase e aftersale.  
 Il brand Naturasì è di per sé uno dei principali nel panorama biologico italiano (FONTE: https://ciboserio.it/i-negozi-specializzati-nel-bio-in-italia/) (awareness), i segmenti di clientela interessati ne sono già a conoscenza e possono semplicemente aprirne il sito web per trovare tutte le informazioni che possono interessare loro (evaluation e purchase). Esiste poi un apposito sito web dove i clienti possono interfacciarsi con l’azienda (aftersale)
 
 **Costumer Relationship**  
