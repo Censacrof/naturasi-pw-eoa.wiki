@@ -43,8 +43,8 @@ Tra i partner chiave figurano principalmente aziende che si occupano di fornitur
 Focus su Terre di Ecor: 4 delle più importanti sono
 - Società agricola biodinamica San Michele
 - Fattoria di Vaira
-- Cascine Orsine Biodinamica
-- La Raia azienda agricola biodinamica
+- Cascine Orsine
+- La Raia azienda agricola biodinamica  
 approfondimento di queste a https://www.naturasi.it/fileadmin/PDF_Files/2019_CP_ITA_Dig.pdf slide 6
 
 
