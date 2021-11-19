@@ -32,7 +32,7 @@ Tramite franchising, l’azienda ricava denaro in diversi modi:
 **Key Resources**  
 Le risorse che permettono e rendono competitivo questo modello di business sono:
 - anzitutto un brand riconosciuto e apprezzato, capace di attirare clienti abituali e non
-- poi il suo codice etico, basato sul rispetto di lavoratori e ambiente
+- poi il suo codice etico, basato sul rispetto di lavoratori e ambiente (FONTI: https://www.naturasi.it/chi-siamo/manifesto)
 - e infine i suoi prodotti a marchio esclusivo, cercati da diversi segmenti di consumatori
 
 **Key Activities**  
